@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Photo Gallery</title>
+	<link rel="stylesheet" href="gallery.css">
+	<script src = "gallery.js"></script>
+</head>
+<body onload="addTabIndex()">
+	
+	<div id = "image">
+		Hover over an image below to display here.
+	</div>
+	
+	<img class = "preview" alt = "anh 1" src = "https://s3-us-west-2.amazonaws.com/s.cdpn.io/389177/bacon.jpg" onmouseover = "upDate(this)" onmouseout = "unDo()" onfocus="upDate(this)" onblur="unDo()">
+	
+	<img class = "preview" alt = "anh 2" src = "https://s3-us-west-2.amazonaws.com/s.cdpn.io/389177/bacon2.JPG" onmouseover = "upDate(this)" onmouseout = "unDo()" onfocus="upDate(this)" onblur="unDo()">
+	
+	<img class = "preview" src = "https://s3-us-west-2.amazonaws.com/s.cdpn.io/389177/bacon3.jpg" alt = "anh 3" onmouseover = "upDate(this)" onmouseout = "unDo()" onfocus="upDate(this)" onblur="unDo()">
+	<img class="preview" 
+     alt="anh 4" 
+     src="https://www.elle.vn/wp-content/uploads/2017/07/25/hinh-anh-dep-1.jpg" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+	 <img class="preview" 
+     alt=" anh 5" 
+     src="https://wp-cms-media.s3.ap-east-1.amazonaws.com/hinh_anh_thien_nhien_va_phong_canh_giup_xua_tan_met_moi_va_cang_thang_2408fbaadf.jpg" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+	 
+	 <img class="preview" 
+     alt="anh 6" 
+     src="https://ktmt.vnmediacdn.com/stores/news_dataimages/nguyenthiluan/082020/02/17/in_article/5840_bai_bien_cat_trang_1-1596268568003.jpg" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+</body>
+</html>
